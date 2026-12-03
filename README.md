@@ -15,46 +15,29 @@
 
 ## 👤 About Me
 
-Hi! I'm **Ihyeon**, an MSc Cyber Security graduate (University of Manchester) with a BSc in Computer Science, based in the UK.
+MSc Cyber Security graduate (University of Manchester) with a CS background. Focused on **detection & response**, **system/protocol security**, and **cloud infrastructure**.
 
-- 🛡️ **Defensive Security & Detection:** Automated endpoint threat detection and active response using **Wazuh**, **Sysmon**, and **PowerShell**.
-- 🎯 **Offensive & Protocol Security:** Hands-on experience with external penetration testing, vulnerability assessment, and protocol/billing security research.
-- ☁️ **Cloud & Systems:** Practical experience across **AWS** (EC2, IAM, Load Balancer, VPN, Security Groups), **Linux**, **Windows**, and backend deployment.
+## 🚀 Highlights
 
-<br>
+- **Wazuh & Sysmon Lab:** Automated Windows threat detection, process kill, and quarantine via PowerShell.
+- **MSc Dissertation (OCPI):** Audited 9 open-source implementations, reproduced 2 billing attacks, proposed 7 fixes, and surveyed ~1,700 hosts.
+- **AWS EC2 Pentest:** Chained findings (Nmap, DIRB, netcat) into an auth bypass (CVSS 9.8) with clear remediation notes.
+- **Secure Reservation System:** Built a reservation system using public/private-key cryptography.
 
-## 🚀 Featured Security Work & Research
+👉 Lab write-ups: **[Security Blog](https://2hy2on.github.io/)**
 
-| Project / Research | Focus Area | Key Highlights |
-| :--- | :--- | :--- |
-| **Endpoint Threat Detection & Automated Containment** | `SIEM` `Active Response` | Automated `mimikatz.exe` detection, process termination, and file quarantine on Windows 11 using **Sysmon**, **Wazuh**, and **PowerShell**. |
-| **OCPI Deployment & Signing Survey** | `MSc Dissertation` `Protocol Security` | Assessed 9 open-source OCPI implementations, reproduced 2 runtime billing attacks, proposed 7 normative fixes, and surveyed ~1,700 live hosts via Censys. |
-| **Black-Box Penetration Test (AWS EC2)** | `Offensive Security` `CVSS` | Chained findings using **Nmap**, **DIRB**, and **netcat** into an authentication bypass (CVSS 9.8) and wrote remediation guidance for non-specialists. |
-| **Secure Flight Reservation System** | `Cryptography` `Secure Design` | Designed and implemented a reservation system using public/private-key cryptography to keep user data confidential and tamper-proof. |
+## 🛠️ Stack
 
-*(👉 Check out detailed lab write-ups and walkthroughs on my **[Security Blog](https://2hy2on.github.io/)**)*
-
-<br>
-
-## 🛠️ Tech Stack & Tools
-
-**Security & Networking**
 <p>
   <img src="https://img.shields.io/badge/Wazuh-00A9E0?style=for-the-badge&logo=wazuh&logoColor=white" />
   <img src="https://img.shields.io/badge/Sysmon-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows11&logoColor=white" />
-</p>
-
-**Cloud & Infrastructure**
-<p>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows11&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
-
-**Languages & Databases**
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
