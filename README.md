@@ -1,6 +1,7 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&text=Ihyeon%20Shin&desc=Cyber%20Security%20%7C%20Detection%20Engineering%20%26%20Cloud%20Infrastructure&animation=fadeIn&fontSize=42&fontColor=ffffff&descSize=18&descAlignY=62&height=230)
+# 🔐 Ihyeon Shin
+### Cyber Security MSc | Detection Engineering & Cloud Infrastructure
 
 [![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-FF0000?style=for-the-badge&logo=comptia&logoColor=white)](https://www.credly.com/badges/4cbc2d98-2236-4140-82aa-a7b7cd83aa6d/linked_in_profile)
 [![SQL Developer](https://img.shields.io/badge/Certification-SQLD-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)]()
@@ -10,7 +11,7 @@
 
 </div>
 
-<br>
+---
 
 ## 👤 About Me
 
@@ -63,12 +64,3 @@ Hi! I'm **Ihyeon**, a **Cyber Security** postgraduate (MSc, University of Manche
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
-
-<br>
-
-## 📊 GitHub Activity
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=2hy2on&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2hy2on&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
