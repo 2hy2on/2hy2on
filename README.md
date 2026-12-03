@@ -17,8 +17,8 @@
 
 Hi! I'm **Ihyeon**, an MSc Cyber Security graduate (University of Manchester) with a BSc in Computer Science, based in the UK.
 
-- 🛡️ **Defensive Security & Detection:** Automated endpoint threat detection and active response using **Wazuh**, **Sysmon**, and **PowerShell**[cite: 3].
-- 🎯 **Offensive & Protocol Security:** Hands-on experience with external penetration testing, vulnerability assessment, and protocol/billing security research[cite: 3].
+- 🛡️ **Defensive Security & Detection:** Automated endpoint threat detection and active response using **Wazuh**, **Sysmon**, and **PowerShell**.
+- 🎯 **Offensive & Protocol Security:** Hands-on experience with external penetration testing, vulnerability assessment, and protocol/billing security research.
 - ☁️ **Cloud & Systems:** Practical experience across **AWS** (EC2, IAM, Load Balancer, VPN, Security Groups), **Linux**, **Windows**, and backend deployment.
 
 <br>
@@ -27,10 +27,10 @@ Hi! I'm **Ihyeon**, an MSc Cyber Security graduate (University of Manchester) wi
 
 | Project / Research | Focus Area | Key Highlights |
 | :--- | :--- | :--- |
-| **Endpoint Threat Detection & Automated Containment** | `SIEM` `Active Response` | Automated `mimikatz.exe` detection, process termination, and file quarantine on Windows 11 using **Sysmon**, **Wazuh**, and **PowerShell**[cite: 3]. |
-| **OCPI Deployment & Signing Survey** | `MSc Dissertation` `Protocol Security` | Assessed 9 open-source OCPI implementations, reproduced 2 runtime billing attacks, proposed 7 normative fixes, and surveyed ~1,700 live hosts via Censys[cite: 3]. |
-| **Black-Box Penetration Test (AWS EC2)** | `Offensive Security` `CVSS` | Chained findings using **Nmap**, **DIRB**, and **netcat** into an authentication bypass (CVSS 9.8) and wrote remediation guidance for non-specialists[cite: 3]. |
-| **Secure Flight Reservation System** | `Cryptography` `Secure Design` | Designed and implemented a reservation system using public/private-key cryptography to keep user data confidential and tamper-proof[cite: 3]. |
+| **Endpoint Threat Detection & Automated Containment** | `SIEM` `Active Response` | Automated `mimikatz.exe` detection, process termination, and file quarantine on Windows 11 using **Sysmon**, **Wazuh**, and **PowerShell**. |
+| **OCPI Deployment & Signing Survey** | `MSc Dissertation` `Protocol Security` | Assessed 9 open-source OCPI implementations, reproduced 2 runtime billing attacks, proposed 7 normative fixes, and surveyed ~1,700 live hosts via Censys. |
+| **Black-Box Penetration Test (AWS EC2)** | `Offensive Security` `CVSS` | Chained findings using **Nmap**, **DIRB**, and **netcat** into an authentication bypass (CVSS 9.8) and wrote remediation guidance for non-specialists. |
+| **Secure Flight Reservation System** | `Cryptography` `Secure Design` | Designed and implemented a reservation system using public/private-key cryptography to keep user data confidential and tamper-proof. |
 
 *(👉 Check out detailed lab write-ups and walkthroughs on my **[Security Blog](https://2hy2on.github.io/)**)*
 
